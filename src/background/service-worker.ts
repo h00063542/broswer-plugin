@@ -447,8 +447,18 @@ async function handleRecordingClear() {
     return { success: false, error: result.error };
   }
 
+  // 停止自动保存
+  storageService.stopAutoSave();
+
+  // 刷新待保存记录
+  await storageService.flushPendingRecords();
+
   // 清除存储
   await storageService.clearSession();
+  
+  // 清除页面内容
+  await storageService.clearPageContents();
+  
   currentSession = null;
 
   await broadcastStateChange(result.previousState, 'idle');

@@ -20,8 +20,10 @@ export const VALID_TRANSITIONS: StateTransition[] = [
   { from: 'idle', to: 'recording', action: 'start' },
   { from: 'recording', to: 'paused', action: 'pause' },
   { from: 'recording', to: 'stopped', action: 'stop' },
+  { from: 'recording', to: 'idle', action: 'clear' },
   { from: 'paused', to: 'recording', action: 'resume' },
   { from: 'paused', to: 'stopped', action: 'stop' },
+  { from: 'paused', to: 'idle', action: 'clear' },
   { from: 'stopped', to: 'idle', action: 'clear' },
   { from: 'stopped', to: 'recording', action: 'start' },
 ];
