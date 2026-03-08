@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>浏览器行为记录器</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="app">
+    <!-- 头部 -->
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">🎬</span>
+        <span class="logo-text">行为记录器</span>
+      </div>
+      <div class="status-badge" id="statusBadge">
+        <span class="status-dot"></span>
+        <span class="status-text">就绪</span>
+      </div>
+    </header>
+
+    <!-- 控制面板 -->
+    <section class="controls">
+      <div class="control-row">
+        <button class="btn btn-primary btn-large" id="btnRecord" title="开始录制">
+          <span class="btn-icon">⏺️</span>
+          <span class="btn-text">开始录制</span>
+        </button>
+        <button class="btn btn-secondary" id="btnPause" title="暂停/继续" disabled>
+          <span class="btn-icon">⏸️</span>
+        </button>
+        <button class="btn btn-danger" id="btnStop" title="停止录制" disabled>
+          <span class="btn-icon">⏹️</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 统计信息 -->
+    <section class="stats">
+      <div class="stat-card">
+        <div class="stat-value" id="recordCount">0</div>
+        <div class="stat-label">操作记录</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="assertionCount">0</div>
+        <div class="stat-label">断言标记</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="duration">00:00</div>
+        <div class="stat-label">录制时长</div>
+      </div>
+    </section>
+
+    <!-- 记录列表 -->
+    <section class="records-section">
+      <div class="section-header">
+        <h3>操作记录</h3>
+        <button class="btn btn-ghost btn-small" id="btnClear" title="清空记录">
+          🗑️ 清空
+        </button>
+      </div>
+      <div class="records-list" id="recordsList">
+        <div class="empty-state">
+          <span class="empty-icon">📝</span>
+          <span class="empty-text">暂无记录</span>
+          <span class="empty-hint">点击"开始录制"开始捕获操作</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 导出面板 -->
+    <section class="export-section">
+      <div class="section-header">
+        <h3>导出</h3>
+      </div>
+      <div class="export-buttons">
+        <button class="btn btn-export" id="btnExportJson" disabled>
+          <span class="export-icon">📄</span>
+          <span>JSON</span>
+        </button>
+        <button class="btn btn-export" id="btnExportPlaywright" disabled>
+          <span class="export-icon">🎭</span>
+          <span>Playwright</span>
+        </button>
+        <button class="btn btn-export" id="btnExportPuppeteer" disabled>
+          <span class="export-icon">🤖</span>
+          <span>Puppeteer</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 提示信息 -->
+    <div class="toast" id="toast" hidden>
+      <span class="toast-icon">✓</span>
+      <span class="toast-text"></span>
+    </div>
+
+    <!-- 底部提示 -->
+    <footer class="footer-hint-bar">
+      <span>💡</span>
+      <span>右键点击元素添加断言</span>
+    </footer>
+  </div>
+
+  <script type="module" src="sidepanel.ts"></script>
+</body>
+</html>

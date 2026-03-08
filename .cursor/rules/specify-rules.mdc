@@ -1,0 +1,32 @@
+﻿# broswer-plugin Development Guidelines
+
+Auto-generated from all feature plans. Last updated: 2025-11-27
+
+## Active Technologies
+- TypeScript 5.x + Vite + CRXJS (Chrome Extension) (003-light-theme-ui)
+- N/A (纯样式变更) (003-light-theme-ui)
+
+
+
+## Project Structure
+
+```text
+src/
+tests/
+```
+
+## Commands
+
+# Add commands for 
+
+## Code Style
+
+General: Follow standard conventions
+
+## Recent Changes
+- 003-light-theme-ui: Added TypeScript 5.x + Vite + CRXJS (Chrome Extension)
+
+
+
+<!-- MANUAL ADDITIONS START -->
+<!-- MANUAL ADDITIONS END -->
