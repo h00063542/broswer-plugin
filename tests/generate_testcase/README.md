@@ -7,7 +7,9 @@
 | 文件 | 说明 |
 |------|------|
 | `scrip_001.json` | 录制数据源 |
-| `scrip_001.spec.ts` | Playwright 测试脚本 |
+| `scrip_001.spec.ts` | Playwright 测试脚本（旧版） |
+| `scrip_001_content_based.spec.ts` | 基于页面内容的发散式测试 |
+| `scrip_002.spec.ts` | SOHO Trade Manager 订单管理系统测试（最新） |
 
 ## 测试场景
 

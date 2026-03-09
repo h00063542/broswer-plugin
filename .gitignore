@@ -33,3 +33,7 @@ coverage/
 *.tmp
 *.temp
 
+# Playwright
+.playwright/
+test-results/
+tests/.auth/
